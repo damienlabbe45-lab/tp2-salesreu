@@ -45,6 +45,8 @@ public class Room {
     }
 
     public String toString(){
-        return "La salle " + this.nameRoom + " a une capacité de "  + this.capacity + " personnes. son identifiant est " + this.id;
+        return "La salle " +
+                this.nameRoom + " a une capacité de "  +
+                this.capacity + " personnes. son identifiant est " + this.id;
     }
 }
