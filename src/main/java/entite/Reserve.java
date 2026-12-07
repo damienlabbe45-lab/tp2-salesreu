@@ -42,6 +42,8 @@ public class Reserve {
     }
 
     public String toString(){
-        return room.toString() + " elle est réservée de " + beginning.toString() + " à " + end.toString() + " le " + date.toString();
+        return room.toString() + " elle est réservée de "
+                + beginning.toString() + " à " + end.toString() +
+                " le " + date.toString();
     }
 }
